@@ -1,0 +1,34 @@
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    border: 2px solid black;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 5%;
+}
+
+input {
+    text-align: center;
+    font-size: 40px;
+    border: none;
+    cursor: pointer;
+
+}
+
+button {
+    width: 124px;
+    height: 43px;
+    margin: 4px;
+    padding: 0px;
+    font-size: 20px;
+}
+
+input::placeholder{
+color: black;
+}
